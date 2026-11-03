@@ -1,0 +1,326 @@
+[
+  {
+    "id": "BLP52SSTN",
+    "source": "BLP52SSTN.stp",
+    "sizeMm": [
+      1356,
+      38,
+      501
+    ],
+    "meshCount": 5,
+    "triangles": 3812,
+    "bytes": 156980
+  },
+  {
+    "id": "BLP92SSTN",
+    "source": "BLP92SSTN.stp",
+    "sizeMm": [
+      2375,
+      38,
+      501
+    ],
+    "meshCount": 8,
+    "triangles": 7112,
+    "bytes": 289004
+  },
+  {
+    "id": "KRA2006TCX",
+    "source": "KRA2006TCX.stp",
+    "sizeMm": [
+      677.42,
+      944.77,
+      572.43
+    ],
+    "meshCount": 52,
+    "triangles": 83190,
+    "bytes": 2842296
+  },
+  {
+    "id": "KRA2006TFCXB",
+    "source": "KRA2006TFCXB.stp",
+    "sizeMm": [
+      677.42,
+      981.54,
+      508.12
+    ],
+    "meshCount": 54,
+    "triangles": 42894,
+    "bytes": 1677484
+  },
+  {
+    "id": "KRA2007TFCXB",
+    "source": "KRA2007TFCXB.stp",
+    "sizeMm": [
+      677.42,
+      981.54,
+      508.12
+    ],
+    "meshCount": 56,
+    "triangles": 43762,
+    "bytes": 1713912
+  },
+  {
+    "id": "KRA2107FCXB",
+    "source": "KRA2107FCXB.stp",
+    "sizeMm": [
+      1016,
+      981.54,
+      508.12
+    ],
+    "meshCount": 57,
+    "triangles": 42152,
+    "bytes": 1650412
+  },
+  {
+    "id": "KRA2210XB",
+    "source": "KRA2210XB.stp",
+    "sizeMm": [
+      1016,
+      981.55,
+      508.12
+    ],
+    "meshCount": 67,
+    "triangles": 58410,
+    "bytes": 2291348
+  },
+  {
+    "id": "KRA26PPS700NP",
+    "source": "KRA26PPS700NP.stp",
+    "sizeMm": [
+      677,
+      700,
+      25
+    ],
+    "meshCount": 1,
+    "triangles": 7636,
+    "bytes": 308884
+  },
+  {
+    "id": "KRA26PPS700US",
+    "source": "KRA26PPS700US.stp",
+    "sizeMm": [
+      677,
+      700,
+      25
+    ],
+    "meshCount": 1,
+    "triangles": 6964,
+    "bytes": 280080
+  },
+  {
+    "id": "KRA26TC400TX",
+    "source": "KRA26TC400TX.stp",
+    "sizeMm": [
+      677,
+      400,
+      302.56
+    ],
+    "meshCount": 18,
+    "triangles": 8062,
+    "bytes": 327576
+  },
+  {
+    "id": "KRA40PPS700NP",
+    "source": "KRA40PPS700NP.stp",
+    "sizeMm": [
+      1016,
+      700,
+      25
+    ],
+    "meshCount": 1,
+    "triangles": 10876,
+    "bytes": 441080
+  },
+  {
+    "id": "KRA40PPS700US",
+    "source": "KRA40PPS700US.stp",
+    "sizeMm": [
+      1016,
+      700,
+      25
+    ],
+    "meshCount": 1,
+    "triangles": 9664,
+    "bytes": 390248
+  },
+  {
+    "id": "KRA40TC400TX",
+    "source": "KRA40TC400TX.stp",
+    "sizeMm": [
+      1016,
+      400,
+      302.56
+    ],
+    "meshCount": 20,
+    "triangles": 9392,
+    "bytes": 380372
+  },
+  {
+    "id": "KRA5311XB",
+    "source": "KRA5311XB.stp",
+    "sizeMm": [
+      1354,
+      981.54,
+      508.12
+    ],
+    "meshCount": 70,
+    "triangles": 60886,
+    "bytes": 2397800
+  },
+  {
+    "id": "KRA53PPS700NP",
+    "source": "KRA53PPS700NP.stp",
+    "sizeMm": [
+      1354,
+      700,
+      25
+    ],
+    "meshCount": 1,
+    "triangles": 14116,
+    "bytes": 573272
+  },
+  {
+    "id": "KRA53PPS700US",
+    "source": "KRA53PPS700US.stp",
+    "sizeMm": [
+      1354,
+      700,
+      25
+    ],
+    "meshCount": 1,
+    "triangles": 12364,
+    "bytes": 500408
+  },
+  {
+    "id": "KRA53TC400TX",
+    "source": "KRA53TC400TX.stp",
+    "sizeMm": [
+      1354,
+      400,
+      302.56
+    ],
+    "meshCount": 28,
+    "triangles": 10726,
+    "bytes": 437196
+  },
+  {
+    "id": "KRA66SST",
+    "source": "KRA66SST.stp",
+    "sizeMm": [
+      1695,
+      38.5,
+      501
+    ],
+    "meshCount": 8,
+    "triangles": 4936,
+    "bytes": 203740
+  },
+  {
+    "id": "KRA78SST",
+    "source": "KRA78SST.stp",
+    "sizeMm": [
+      2036,
+      38,
+      501
+    ],
+    "meshCount": 7,
+    "triangles": 6012,
+    "bytes": 245008
+  },
+  {
+    "id": "KRABL1DLXB",
+    "source": "KRABL1DLXB.stp",
+    "sizeMm": [
+      677,
+      2123.5,
+      509
+    ],
+    "meshCount": 50,
+    "triangles": 63534,
+    "bytes": 2171500
+  },
+  {
+    "id": "KRABL1DRXB",
+    "source": "KRABL1DRXB.stp",
+    "sizeMm": [
+      677,
+      2123.5,
+      509
+    ],
+    "meshCount": 51,
+    "triangles": 64006,
+    "bytes": 2196100
+  },
+  {
+    "id": "KRABL2DXB",
+    "source": "KRABL2DXB.stp",
+    "sizeMm": [
+      1016,
+      2123.5,
+      509
+    ],
+    "meshCount": 62,
+    "triangles": 90082,
+    "bytes": 2931596
+  },
+  {
+    "id": "KRADD26TFCXB",
+    "source": "KRADD26TFCXB.stp",
+    "sizeMm": [
+      677.42,
+      981.54,
+      509.02
+    ],
+    "meshCount": 54,
+    "triangles": 62918,
+    "bytes": 2382352
+  },
+  {
+    "id": "KRASDR26TFCXB",
+    "source": "KRASDR26TFCXB.stp",
+    "sizeMm": [
+      677.42,
+      981.54,
+      731.74
+    ],
+    "meshCount": 68,
+    "triangles": 60034,
+    "bytes": 2290968
+  },
+  {
+    "id": "KRAWCC26TFCXB",
+    "source": "KRAWCC26TFCXB.stp",
+    "sizeMm": [
+      677.19,
+      981.54,
+      505.64
+    ],
+    "meshCount": 59,
+    "triangles": 70618,
+    "bytes": 2637884
+  },
+  {
+    "id": "KRABVB",
+    "source": "KRABVB.stp",
+    "sizeMm": [
+      40,
+      2123,
+      120
+    ],
+    "meshCount": 1,
+    "triangles": 2268,
+    "bytes": 90080
+  },
+  {
+    "id": "KRALEGSTAX",
+    "source": "KRALEGSTAX.stp",
+    "sizeMm": [
+      160.9,
+      981.54,
+      501
+    ],
+    "meshCount": 7,
+    "triangles": 9936,
+    "bytes": 379572
+  }
+]
